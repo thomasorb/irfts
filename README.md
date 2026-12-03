@@ -33,3 +33,4 @@ Chaque élément devrait être séparé d’une distance d’environ 15 cm. Les 
 ### Alignement final
 8.	Valider qu’il y a interférence, en observant si les deux séries de points sont superposées et scintillent.
 -	Pour atteindre un meilleur alignement, modifier légèrement  les positions des coins cubes. La lame séparatrice et la source ne doivent plus être déplacées à ce stade. Il ne faut toucher qu’à une composante à la fois pour atteindre la meilleure position pour chaque axe. C’est une étape qui peut être faite plusieurs fois jusqu’à obtention du meilleur alignement possible.
+9. Lorsque le tout est bien aligné, il faut ensuite déplacer seulement la source laser selon l'axe des y, de sorte que le laser n'arrive plus directement dans le coin des deux miroirs cubes, pour obtenir une interférence claire.
